@@ -1,0 +1,9 @@
+{
+  "platformName": "Android",
+  "automationName": "UiAutomator2",
+  "deviceName": "10.221.65.224:5555",
+  "platformVersion": "16",
+  "appPackage": "com.legrand.homecontrol",
+  "appActivity": "com.netatmo.legrand.homecontent.MainActivity",
+  "server": "http://127.0.0.1:4723"
+}
